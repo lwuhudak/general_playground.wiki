@@ -1,0 +1,1 @@
+Welcome to my python learning journey. Will use this page for documentation & logging of ideas
